@@ -1,20 +1,20 @@
 {
-  "name": "Yasmin nails",
-  "short_name": "Yasmin",
+  "name": "The Place of Lores Nails",
+  "short_name": "The",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/yasminnails/",
-  "scope": "/yasminnails/",
+  "start_url": "/theplaceofloresnails/",
+  "scope": "/theplaceofloresnails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/yasminnails/icons/icon-192x192.png",
+      "src": "/theplaceofloresnails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/yasminnails/icons/icon-512x512.png",
+      "src": "/theplaceofloresnails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

@@ -1,22 +1,22 @@
-// sw.js - Service Worker para Yasmin nails
+// sw.js - Service Worker para The Place of Lores Nails
 
-const CACHE_NAME = 'yasminnails-v1';
+const CACHE_NAME = 'theplaceofloresnails-v1';
 const urlsToCache = [
-  '/yasminnails/',
-  '/yasminnails/index.html',
-  '/yasminnails/admin.html',
-  '/yasminnails/admin-login.html',
-  '/yasminnails/setup-wizard.html',
-  '/yasminnails/editar-negocio.html',
-  '/yasminnails/manifest.json',
-  '/yasminnails/icons/icon-72x72.png',
-  '/yasminnails/icons/icon-96x96.png',
-  '/yasminnails/icons/icon-128x128.png',
-  '/yasminnails/icons/icon-144x144.png',
-  '/yasminnails/icons/icon-152x152.png',
-  '/yasminnails/icons/icon-192x192.png',
-  '/yasminnails/icons/icon-384x384.png',
-  '/yasminnails/icons/icon-512x512.png'
+  '/theplaceofloresnails/',
+  '/theplaceofloresnails/index.html',
+  '/theplaceofloresnails/admin.html',
+  '/theplaceofloresnails/admin-login.html',
+  '/theplaceofloresnails/setup-wizard.html',
+  '/theplaceofloresnails/editar-negocio.html',
+  '/theplaceofloresnails/manifest.json',
+  '/theplaceofloresnails/icons/icon-72x72.png',
+  '/theplaceofloresnails/icons/icon-96x96.png',
+  '/theplaceofloresnails/icons/icon-128x128.png',
+  '/theplaceofloresnails/icons/icon-144x144.png',
+  '/theplaceofloresnails/icons/icon-152x152.png',
+  '/theplaceofloresnails/icons/icon-192x192.png',
+  '/theplaceofloresnails/icons/icon-384x384.png',
+  '/theplaceofloresnails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/yasminnails/icons/icon-192x192.png');
+            return caches.match('/theplaceofloresnails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para Yasmin nails');
+console.log('✅ Service Worker configurado para The Place of Lores Nails');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);
